@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/33c_rptbb9lsd.js"
+3:I[2971,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+13:"$Sreact.suspense"
+:HL["/_next/static/chunks/2j6icy1-mnetn.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto w-full max-w-6xl px-5 sm:px-8 py-32","children":[["$","p",null,{"className":"font-serif text-sm text-teal-dark","children":"404"}],["$","h1",null,{"className":"mt-2 font-serif text-4xl font-semibold","children":"Page not found"}],["$","p",null,{"className":"mt-4 text-slate","children":"The page you are looking for does not exist."}],["$","div",null,{"className":"mt-8","children":["$","$L6",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors border border-navy/20 text-navy hover:border-navy hover:bg-mist","children":"Back to home"}]}]]}],null,"$Ld"]}],"p":"$@e","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2j6icy1-mnetn.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/33c_rptbb9lsd.js","async":true}]],["$","html",null,{"lang":"en","dir":"ltr","children":["$","body",null,{"className":"flex min-h-screen flex-col","children":[["$","$L3",null,{}],["$","main",null,{"id":"main","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"mx-auto w-full max-w-6xl px-5 sm:px-8 py-32","children":[["$","p",null,{"className":"font-serif text-sm text-teal-dark","children":"404"}],["$","h1",null,{"className":"mt-2 font-serif text-4xl font-semibold","children":"Page not found"}],["$","p",null,{"className":"mt-4 text-slate","children":"The page you are looking for does not exist."}],["$","div",null,{"className":"mt-8","children":["$","$L6",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors border border-navy/20 text-navy hover:border-navy hover:bg-mist","children":"Back to home"}]}]]}],[]]}]}],["$","footer",null,{"className":"bg-ink text-white/70","children":[["$","div",null,{"className":"mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"flex items-center gap-2.5 text-white","children":[["$","svg",null,{"viewBox":"0 0 32 32","className":"h-7 w-7","aria-hidden":"true","children":[["$","circle",null,{"cx":"16","cy":"16","r":"15","fill":"none","stroke":"#14a3a3","strokeOpacity":".35","strokeWidth":"2"}],["$","circle",null,{"cx":"16","cy":"16","r":"9","fill":"none","stroke":"#14a3a3","strokeOpacity":".65","strokeWidth":"2"}],["$","circle",null,{"cx":"16","cy":"16","r":"4","fill":"#14a3a3"}]]}],["$","span",null,{"className":"font-serif text-xl font-semibold tracking-tight","children":"Nibras"}]]}],["$","p",null,{"className":"mt-4 max-w-sm text-sm leading-relaxed","children":"AI, software and security for businesses in Mauritania and across Africa."}],["$","p",null,{"className":"mt-3 text-sm","children":"Nouakchott, Mauritania"}],["$","div",null,{"className":"mt-5","children":null}]]}],["$","nav",null,{"aria-label":"Footer: company","children":[["$","h2",null,{"className":"text-xs font-semibold uppercase tracking-[0.16em] text-white","children":"Company"}],["$","ul",null,{"className":"mt-4 space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L6",null,{"className":"hover:text-white","href":"/about/","children":"About"}]}],["$","li",null,{"children":["$","$L6",null,{"className":"hover:text-white","href":"/approach/","children":"Approach"}]}],["$","li",null,{"children":["$","$L6",null,{"className":"hover:text-white","href":"/contact/","children":"Contact"}]}]]}]]}],["$","nav",null,{"aria-label":"Footer: explore","children":[["$","h2",null,{"className":"text-xs font-semibold uppercase tracking-[0.16em] text-white","children":"Explore"}],["$","ul",null,{"className":"mt-4 space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L6",null,{"className":"hover:text-white","href":"/what-we-do/","children":"What we do"}]}],["$","li",null,{"children":["$","$L6",null,{"className":"hover:text-white","href":"/solutions/","children":"Solutions"}]}]]}]]}]]}],["$","div",null,{"className":"border-t border-white/10","children":["$","div",null,{"className":"mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col gap-2 py-6 text-xs sm:flex-row sm:justify-between","children":[["$","p",null,{"children":["© ",2026," Nibras. ","All rights reserved."]}],["$","p",null,{"className":"text-white/50","children":"Nibras is an early-stage company. Products described on this site are in development."}]]}]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b1a2e"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nibras: AI and secure software for African businesses"}],["$","meta","1",{"name":"description","content":"Nibras is a technology company in Nouakchott, Mauritania, building AI, software and security solutions that help businesses make better decisions with their own data."}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]}],null]}],"$L1e"]}],"p":"$@1f","v":null,"s":"$8"}},"u":"$@20","b":"kb1_Yx_igrja9PhntGHWM"}
+21:I[97367,["$2"],"OutletBoundary"]
+23:I[27201,["$2"],"IconMark"]
+d:["$","$L21",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+14:["$","meta","2",{"property":"og:title","content":"Nibras: AI and secure software for African businesses"}]
+15:["$","meta","3",{"property":"og:description","content":"Nibras is a technology company in Nouakchott, Mauritania, building AI, software and security solutions that help businesses make better decisions with their own data."}]
+16:["$","meta","4",{"property":"og:site_name","content":"Nibras"}]
+17:["$","meta","5",{"property":"og:locale","content":"en_US"}]
+18:["$","meta","6",{"property":"og:type","content":"website"}]
+19:["$","meta","7",{"name":"twitter:card","content":"summary"}]
+1a:["$","meta","8",{"name":"twitter:title","content":"Nibras: AI and secure software for African businesses"}]
+1b:["$","meta","9",{"name":"twitter:description","content":"Nibras is a technology company in Nouakchott, Mauritania, building AI, software and security solutions that help businesses make better decisions with their own data."}]
+1c:["$","link","10",{"rel":"icon","href":"/favicon.svg"}]
+1d:["$","$L23","11",{}]
+1e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+8:300
+22:null
+20:true
+8:C
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+e:"$undefined"
